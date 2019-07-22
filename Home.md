@@ -2,7 +2,7 @@
 
 The is the Wiki for my World Happiness visualization! Here, you will find my brain dumps of the project.
 
-# 7.22.2019 Observations
+## 7.22.2019 Observations
 
 * The data is separated into columns, which rank countries from 1~156. 
 * There are 10 columns of data.
