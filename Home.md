@@ -1,6 +1,8 @@
 # Welcome
 
-The is the Wiki for my World Happiness visualization! Here, you will find my brain dumps of the project.
+The is the Wiki for my World Happiness visualization!
+
+Here, you will find my brain dumps of the project.
 
 ## 7.22.2019 Observations
 
